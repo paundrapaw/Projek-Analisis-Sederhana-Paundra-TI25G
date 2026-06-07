@@ -1,0 +1,1001 @@
+ID_Transaksi,Nama_Makanan,Harga,Jumlah_Beli,Hari,Metode_Pembayaran,Diskon,Total_Bayar,Rating,Status_Laris
+1,Gado-Gado,12000,7,Senin,Transfer,5,79800.0,3,Laris
+2,Burger,22000,3,Senin,Transfer,0,66000.0,5,Tidak Laris
+3,Sate Ayam,20000,10,Jumat,Cash,15,170000.0,4,Laris
+4,Gado-Gado,12000,1,Senin,Transfer,0,12000.0,3,Tidak Laris
+5,Soto Ayam,14000,1,Sabtu,QRIS,15,11900.0,3,Tidak Laris
+6,Rendang,25000,8,Kamis,QRIS,0,200000.0,3,Laris
+7,Ayam Geprek,18000,7,Kamis,Cash,5,119700.0,1,Laris
+8,Sate Ayam,20000,9,Rabu,Transfer,15,153000.0,4,Laris
+9,Soto Ayam,14000,6,Jumat,Transfer,0,84000.0,5,Laris
+10,Ayam Geprek,18000,8,Selasa,QRIS,15,122400.0,1,Laris
+11,Burger,22000,8,Kamis,Transfer,5,167200.0,5,Laris
+12,Bakso,13000,9,Jumat,QRIS,15,99450.0,3,Laris
+13,Mie Goreng,12000,9,Kamis,Cash,0,108000.0,1,Laris
+14,Gado-Gado,12000,6,Rabu,Cash,10,64800.0,4,Laris
+15,Bakso,13000,2,Rabu,Transfer,0,26000.0,2,Tidak Laris
+16,Sate Ayam,20000,8,Selasa,QRIS,10,144000.0,5,Laris
+17,Nasi Padang,20000,3,Selasa,Cash,0,60000.0,2,Tidak Laris
+18,Rendang,25000,7,Senin,Cash,0,175000.0,1,Laris
+19,Rendang,25000,9,Senin,Cash,10,202500.0,4,Laris
+20,Bakso,13000,6,Kamis,Transfer,15,66300.0,2,Laris
+21,Burger,22000,3,Senin,QRIS,10,59400.0,5,Tidak Laris
+22,Soto Ayam,14000,1,Minggu,Transfer,0,14000.0,2,Tidak Laris
+23,Soto Ayam,14000,3,Rabu,Cash,0,42000.0,5,Tidak Laris
+24,Bakso,13000,7,Selasa,QRIS,15,77350.0,2,Laris
+25,Mie Goreng,12000,7,Sabtu,QRIS,15,71400.0,1,Laris
+26,Sate Ayam,20000,1,Rabu,Transfer,5,19000.0,3,Tidak Laris
+27,Soto Ayam,14000,3,Jumat,Transfer,5,39900.0,1,Tidak Laris
+28,Gado-Gado,12000,3,Minggu,Transfer,15,30600.0,3,Tidak Laris
+29,Bakso,13000,2,Selasa,Transfer,0,26000.0,5,Tidak Laris
+30,Mie Goreng,12000,6,Sabtu,Transfer,5,68400.0,5,Laris
+31,Gado-Gado,12000,9,Sabtu,QRIS,10,97200.0,2,Laris
+32,Nasi Goreng,15000,8,Minggu,QRIS,10,108000.0,2,Laris
+33,Ayam Geprek,18000,1,Rabu,Cash,5,17100.0,5,Tidak Laris
+34,Rendang,25000,8,Senin,Transfer,15,170000.0,1,Laris
+35,Soto Ayam,14000,2,Sabtu,Cash,15,23800.0,5,Tidak Laris
+36,Rendang,25000,10,Kamis,Transfer,0,250000.0,2,Laris
+37,Mie Goreng,12000,9,Kamis,Cash,15,91800.0,4,Laris
+38,Bakso,13000,1,Rabu,QRIS,15,11050.0,2,Tidak Laris
+39,Burger,22000,2,Selasa,Cash,15,37400.0,5,Tidak Laris
+40,Ayam Geprek,18000,4,Selasa,Cash,15,61200.0,2,Tidak Laris
+41,Burger,22000,7,Kamis,Cash,5,146300.0,2,Laris
+42,Mie Goreng,12000,4,Rabu,Cash,10,43200.0,2,Tidak Laris
+43,Nasi Padang,20000,9,Jumat,Transfer,5,171000.0,3,Laris
+44,Bakso,13000,8,Jumat,Cash,15,88400.0,3,Laris
+45,Sate Ayam,20000,10,Selasa,QRIS,15,170000.0,3,Laris
+46,Rendang,25000,9,Senin,Cash,10,202500.0,4,Laris
+47,Soto Ayam,14000,8,Senin,Cash,15,95200.0,5,Laris
+48,Burger,22000,5,Senin,Cash,0,110000.0,3,Laris
+49,Gado-Gado,12000,2,Rabu,Cash,5,22800.0,4,Tidak Laris
+50,Sate Ayam,20000,2,Jumat,QRIS,10,36000.0,2,Tidak Laris
+51,Nasi Padang,20000,10,Sabtu,Cash,0,200000.0,2,Laris
+52,Ayam Geprek,18000,8,Minggu,Transfer,15,122400.0,3,Laris
+53,Nasi Goreng,15000,8,Kamis,Transfer,15,102000.0,4,Laris
+54,Sate Ayam,20000,8,Senin,Transfer,0,160000.0,4,Laris
+55,Rendang,25000,3,Rabu,Transfer,15,63750.0,5,Tidak Laris
+56,Ayam Geprek,18000,9,Sabtu,QRIS,5,153900.0,1,Laris
+57,Burger,22000,9,Sabtu,Cash,15,168300.0,3,Laris
+58,Burger,22000,6,Minggu,Transfer,10,118800.0,1,Laris
+59,Sate Ayam,20000,3,Jumat,QRIS,0,60000.0,4,Tidak Laris
+60,Soto Ayam,14000,2,Rabu,Cash,0,28000.0,4,Tidak Laris
+61,Ayam Geprek,18000,10,Sabtu,QRIS,10,162000.0,3,Laris
+62,Soto Ayam,14000,8,Minggu,QRIS,0,112000.0,5,Laris
+63,Gado-Gado,12000,5,Minggu,QRIS,15,51000.0,4,Laris
+64,Mie Goreng,12000,4,Sabtu,Transfer,0,48000.0,2,Tidak Laris
+65,Sate Ayam,20000,5,Sabtu,Cash,15,85000.0,4,Laris
+66,Ayam Geprek,18000,10,Selasa,QRIS,5,171000.0,4,Laris
+67,Burger,22000,5,Senin,Transfer,0,110000.0,5,Laris
+68,Bakso,13000,4,Jumat,Cash,10,46800.0,2,Tidak Laris
+69,Gado-Gado,12000,2,Sabtu,QRIS,0,24000.0,3,Tidak Laris
+70,Sate Ayam,20000,10,Kamis,QRIS,15,170000.0,4,Laris
+71,Bakso,13000,8,Selasa,Transfer,0,104000.0,5,Laris
+72,Burger,22000,3,Rabu,Transfer,0,66000.0,4,Tidak Laris
+73,Rendang,25000,10,Minggu,Cash,0,250000.0,5,Laris
+74,Soto Ayam,14000,1,Senin,QRIS,10,12600.0,1,Tidak Laris
+75,Rendang,25000,4,Kamis,Cash,10,90000.0,5,Tidak Laris
+76,Bakso,13000,9,Minggu,Transfer,0,117000.0,3,Laris
+77,Rendang,25000,6,Kamis,Transfer,5,142500.0,4,Laris
+78,Gado-Gado,12000,4,Kamis,QRIS,10,43200.0,2,Tidak Laris
+79,Nasi Padang,20000,7,Minggu,Transfer,0,140000.0,4,Laris
+80,Bakso,13000,3,Sabtu,Transfer,0,39000.0,1,Tidak Laris
+81,Sate Ayam,20000,5,Selasa,Cash,15,85000.0,4,Laris
+82,Burger,22000,1,Kamis,QRIS,5,20900.0,3,Tidak Laris
+83,Sate Ayam,20000,10,Minggu,Cash,0,200000.0,4,Laris
+84,Gado-Gado,12000,4,Sabtu,QRIS,10,43200.0,2,Tidak Laris
+85,Nasi Padang,20000,7,Kamis,Transfer,10,126000.0,2,Laris
+86,Nasi Goreng,15000,4,Minggu,Cash,0,60000.0,1,Tidak Laris
+87,Nasi Goreng,15000,3,Senin,Transfer,0,45000.0,5,Tidak Laris
+88,Soto Ayam,14000,2,Jumat,QRIS,0,28000.0,2,Tidak Laris
+89,Burger,22000,9,Minggu,QRIS,15,168300.0,5,Laris
+90,Gado-Gado,12000,7,Rabu,Transfer,5,79800.0,5,Laris
+91,Bakso,13000,5,Sabtu,QRIS,10,58500.0,2,Laris
+92,Gado-Gado,12000,10,Jumat,QRIS,15,102000.0,2,Laris
+93,Sate Ayam,20000,6,Sabtu,QRIS,0,120000.0,4,Laris
+94,Soto Ayam,14000,7,Selasa,Cash,10,88200.0,5,Laris
+95,Nasi Goreng,15000,5,Selasa,Cash,5,71250.0,3,Laris
+96,Burger,22000,6,Sabtu,Cash,15,112200.0,2,Laris
+97,Soto Ayam,14000,9,Kamis,QRIS,5,119700.0,3,Laris
+98,Burger,22000,9,Minggu,QRIS,0,198000.0,3,Laris
+99,Gado-Gado,12000,10,Rabu,QRIS,5,114000.0,4,Laris
+100,Mie Goreng,12000,7,Jumat,QRIS,10,75600.0,5,Laris
+101,Rendang,25000,10,Jumat,QRIS,10,225000.0,3,Laris
+102,Mie Goreng,12000,1,Sabtu,Transfer,10,10800.0,1,Tidak Laris
+103,Soto Ayam,14000,5,Jumat,Transfer,5,66500.0,2,Laris
+104,Gado-Gado,12000,9,Sabtu,QRIS,0,108000.0,4,Laris
+105,Burger,22000,3,Jumat,QRIS,15,56100.0,2,Tidak Laris
+106,Ayam Geprek,18000,2,Senin,Transfer,10,32400.0,1,Tidak Laris
+107,Nasi Goreng,15000,7,Kamis,Cash,0,105000.0,5,Laris
+108,Bakso,13000,10,Jumat,QRIS,10,117000.0,4,Laris
+109,Burger,22000,10,Rabu,Transfer,15,187000.0,1,Laris
+110,Nasi Goreng,15000,5,Jumat,Transfer,5,71250.0,1,Laris
+111,Sate Ayam,20000,9,Kamis,Transfer,0,180000.0,2,Laris
+112,Burger,22000,1,Sabtu,Transfer,15,18700.0,2,Tidak Laris
+113,Sate Ayam,20000,6,Jumat,Transfer,0,120000.0,4,Laris
+114,Burger,22000,7,Jumat,Transfer,5,146300.0,5,Laris
+115,Sate Ayam,20000,10,Jumat,QRIS,15,170000.0,1,Laris
+116,Soto Ayam,14000,10,Rabu,Transfer,0,140000.0,2,Laris
+117,Soto Ayam,14000,9,Senin,QRIS,15,107100.0,3,Laris
+118,Mie Goreng,12000,5,Jumat,Transfer,5,57000.0,1,Laris
+119,Soto Ayam,14000,9,Senin,Cash,10,113400.0,2,Laris
+120,Soto Ayam,14000,3,Kamis,Transfer,0,42000.0,3,Tidak Laris
+121,Burger,22000,9,Selasa,Transfer,15,168300.0,3,Laris
+122,Rendang,25000,7,Selasa,Cash,5,166250.0,2,Laris
+123,Ayam Geprek,18000,5,Rabu,Cash,0,90000.0,1,Laris
+124,Sate Ayam,20000,7,Sabtu,Cash,0,140000.0,1,Laris
+125,Ayam Geprek,18000,4,Minggu,QRIS,10,64800.0,5,Tidak Laris
+126,Gado-Gado,12000,7,Jumat,Transfer,5,79800.0,5,Laris
+127,Nasi Goreng,15000,10,Rabu,Transfer,10,135000.0,1,Laris
+128,Bakso,13000,8,Sabtu,Cash,10,93600.0,5,Laris
+129,Mie Goreng,12000,8,Rabu,Transfer,15,81600.0,1,Laris
+130,Nasi Padang,20000,1,Senin,QRIS,10,18000.0,4,Tidak Laris
+131,Burger,22000,9,Kamis,QRIS,15,168300.0,5,Laris
+132,Rendang,25000,2,Jumat,Transfer,15,42500.0,2,Tidak Laris
+133,Mie Goreng,12000,2,Jumat,QRIS,0,24000.0,1,Tidak Laris
+134,Burger,22000,4,Jumat,Transfer,0,88000.0,1,Tidak Laris
+135,Sate Ayam,20000,3,Minggu,Cash,5,57000.0,1,Tidak Laris
+136,Rendang,25000,8,Jumat,QRIS,0,200000.0,3,Laris
+137,Rendang,25000,10,Rabu,Transfer,5,237500.0,5,Laris
+138,Gado-Gado,12000,6,Jumat,Cash,5,68400.0,4,Laris
+139,Sate Ayam,20000,6,Sabtu,Cash,0,120000.0,4,Laris
+140,Nasi Goreng,15000,5,Rabu,QRIS,15,63750.0,4,Laris
+141,Ayam Geprek,18000,3,Sabtu,Transfer,5,51300.0,4,Tidak Laris
+142,Soto Ayam,14000,2,Rabu,Transfer,15,23800.0,1,Tidak Laris
+143,Soto Ayam,14000,10,Jumat,Transfer,5,133000.0,2,Laris
+144,Bakso,13000,4,Jumat,QRIS,0,52000.0,4,Tidak Laris
+145,Nasi Goreng,15000,2,Selasa,Transfer,0,30000.0,4,Tidak Laris
+146,Burger,22000,6,Rabu,QRIS,10,118800.0,2,Laris
+147,Sate Ayam,20000,8,Selasa,QRIS,5,152000.0,4,Laris
+148,Bakso,13000,2,Jumat,Transfer,10,23400.0,1,Tidak Laris
+149,Bakso,13000,3,Rabu,QRIS,10,35100.0,4,Tidak Laris
+150,Soto Ayam,14000,1,Sabtu,QRIS,0,14000.0,2,Tidak Laris
+151,Burger,22000,4,Jumat,Cash,0,88000.0,3,Tidak Laris
+152,Bakso,13000,5,Jumat,QRIS,0,65000.0,3,Laris
+153,Rendang,25000,5,Minggu,Transfer,0,125000.0,5,Laris
+154,Sate Ayam,20000,6,Jumat,Transfer,15,102000.0,2,Laris
+155,Nasi Goreng,15000,6,Kamis,QRIS,10,81000.0,5,Laris
+156,Nasi Goreng,15000,3,Minggu,Transfer,0,45000.0,4,Tidak Laris
+157,Rendang,25000,7,Kamis,Cash,0,175000.0,1,Laris
+158,Burger,22000,4,Minggu,QRIS,5,83600.0,2,Tidak Laris
+159,Mie Goreng,12000,5,Sabtu,QRIS,15,51000.0,4,Laris
+160,Nasi Goreng,15000,9,Senin,Cash,15,114750.0,1,Laris
+161,Rendang,25000,8,Rabu,Cash,15,170000.0,4,Laris
+162,Nasi Padang,20000,1,Senin,QRIS,10,18000.0,5,Tidak Laris
+163,Mie Goreng,12000,10,Sabtu,Transfer,15,102000.0,2,Laris
+164,Nasi Goreng,15000,8,Senin,Transfer,15,102000.0,5,Laris
+165,Sate Ayam,20000,10,Minggu,Cash,10,180000.0,5,Laris
+166,Ayam Geprek,18000,8,Senin,Transfer,0,144000.0,3,Laris
+167,Ayam Geprek,18000,2,Jumat,Cash,15,30600.0,5,Tidak Laris
+168,Rendang,25000,5,Kamis,Transfer,15,106250.0,4,Laris
+169,Bakso,13000,8,Rabu,Transfer,10,93600.0,2,Laris
+170,Mie Goreng,12000,7,Minggu,QRIS,15,71400.0,5,Laris
+171,Bakso,13000,2,Jumat,Cash,10,23400.0,2,Tidak Laris
+172,Mie Goreng,12000,8,Rabu,Cash,15,81600.0,1,Laris
+173,Mie Goreng,12000,8,Kamis,Transfer,0,96000.0,1,Laris
+174,Gado-Gado,12000,9,Sabtu,Cash,5,102600.0,5,Laris
+175,Burger,22000,5,Sabtu,QRIS,0,110000.0,5,Laris
+176,Ayam Geprek,18000,1,Selasa,Cash,10,16200.0,5,Tidak Laris
+177,Burger,22000,7,Minggu,QRIS,5,146300.0,4,Laris
+178,Ayam Geprek,18000,5,Rabu,QRIS,10,81000.0,4,Laris
+179,Rendang,25000,7,Jumat,Cash,5,166250.0,1,Laris
+180,Gado-Gado,12000,1,Selasa,QRIS,5,11400.0,3,Tidak Laris
+181,Bakso,13000,7,Rabu,QRIS,15,77350.0,3,Laris
+182,Burger,22000,9,Sabtu,Transfer,5,188100.0,5,Laris
+183,Ayam Geprek,18000,5,Rabu,Transfer,5,85500.0,1,Laris
+184,Burger,22000,6,Sabtu,Transfer,10,118800.0,4,Laris
+185,Soto Ayam,14000,5,Minggu,Transfer,5,66500.0,4,Laris
+186,Sate Ayam,20000,8,Rabu,Cash,5,152000.0,3,Laris
+187,Bakso,13000,10,Kamis,Cash,15,110500.0,3,Laris
+188,Burger,22000,8,Sabtu,QRIS,5,167200.0,1,Laris
+189,Nasi Padang,20000,9,Senin,Cash,5,171000.0,4,Laris
+190,Bakso,13000,5,Senin,Cash,0,65000.0,1,Laris
+191,Rendang,25000,7,Jumat,Transfer,5,166250.0,5,Laris
+192,Nasi Padang,20000,10,Jumat,Transfer,10,180000.0,1,Laris
+193,Nasi Goreng,15000,7,Senin,QRIS,0,105000.0,3,Laris
+194,Gado-Gado,12000,3,Selasa,Cash,0,36000.0,2,Tidak Laris
+195,Mie Goreng,12000,5,Rabu,QRIS,15,51000.0,2,Laris
+196,Ayam Geprek,18000,6,Kamis,Cash,0,108000.0,5,Laris
+197,Burger,22000,3,Senin,Transfer,10,59400.0,2,Tidak Laris
+198,Burger,22000,7,Kamis,Cash,15,130900.0,5,Laris
+199,Mie Goreng,12000,4,Kamis,QRIS,0,48000.0,1,Tidak Laris
+200,Bakso,13000,9,Kamis,QRIS,0,117000.0,3,Laris
+201,Mie Goreng,12000,1,Minggu,Transfer,0,12000.0,2,Tidak Laris
+202,Nasi Goreng,15000,9,Senin,Transfer,5,128250.0,5,Laris
+203,Nasi Padang,20000,4,Minggu,Cash,0,80000.0,4,Tidak Laris
+204,Sate Ayam,20000,6,Sabtu,Cash,0,120000.0,5,Laris
+205,Soto Ayam,14000,2,Jumat,Cash,10,25200.0,4,Tidak Laris
+206,Sate Ayam,20000,5,Senin,QRIS,10,90000.0,4,Laris
+207,Sate Ayam,20000,6,Rabu,Transfer,10,108000.0,5,Laris
+208,Sate Ayam,20000,6,Minggu,Cash,15,102000.0,2,Laris
+209,Sate Ayam,20000,4,Minggu,Transfer,0,80000.0,4,Tidak Laris
+210,Soto Ayam,14000,1,Kamis,Cash,10,12600.0,4,Tidak Laris
+211,Nasi Goreng,15000,8,Kamis,Cash,0,120000.0,1,Laris
+212,Nasi Goreng,15000,6,Jumat,Transfer,10,81000.0,5,Laris
+213,Rendang,25000,7,Rabu,Transfer,0,175000.0,1,Laris
+214,Ayam Geprek,18000,7,Rabu,Transfer,10,113400.0,5,Laris
+215,Bakso,13000,7,Kamis,Transfer,0,91000.0,3,Laris
+216,Mie Goreng,12000,10,Minggu,Cash,10,108000.0,4,Laris
+217,Mie Goreng,12000,9,Senin,Transfer,5,102600.0,1,Laris
+218,Rendang,25000,6,Rabu,QRIS,0,150000.0,5,Laris
+219,Nasi Padang,20000,7,Jumat,Cash,0,140000.0,3,Laris
+220,Gado-Gado,12000,4,Kamis,Transfer,15,40800.0,2,Tidak Laris
+221,Soto Ayam,14000,2,Kamis,Cash,10,25200.0,1,Tidak Laris
+222,Mie Goreng,12000,6,Selasa,Transfer,5,68400.0,5,Laris
+223,Soto Ayam,14000,8,Jumat,Cash,15,95200.0,2,Laris
+224,Burger,22000,7,Sabtu,Transfer,5,146300.0,4,Laris
+225,Mie Goreng,12000,10,Rabu,Transfer,15,102000.0,2,Laris
+226,Sate Ayam,20000,4,Sabtu,Transfer,15,68000.0,2,Tidak Laris
+227,Nasi Goreng,15000,5,Minggu,Cash,0,75000.0,5,Laris
+228,Bakso,13000,5,Minggu,Transfer,5,61750.0,2,Laris
+229,Sate Ayam,20000,1,Sabtu,Cash,5,19000.0,3,Tidak Laris
+230,Rendang,25000,7,Minggu,Transfer,5,166250.0,3,Laris
+231,Ayam Geprek,18000,10,Kamis,Cash,5,171000.0,3,Laris
+232,Burger,22000,4,Rabu,Cash,0,88000.0,3,Tidak Laris
+233,Gado-Gado,12000,4,Selasa,Cash,15,40800.0,2,Tidak Laris
+234,Mie Goreng,12000,10,Sabtu,Transfer,0,120000.0,5,Laris
+235,Bakso,13000,5,Rabu,Transfer,0,65000.0,4,Laris
+236,Soto Ayam,14000,5,Sabtu,Cash,15,59500.0,4,Laris
+237,Nasi Padang,20000,8,Senin,QRIS,0,160000.0,1,Laris
+238,Sate Ayam,20000,6,Rabu,QRIS,15,102000.0,1,Laris
+239,Nasi Goreng,15000,2,Senin,Transfer,15,25500.0,1,Tidak Laris
+240,Soto Ayam,14000,8,Rabu,Cash,5,106400.0,1,Laris
+241,Gado-Gado,12000,2,Kamis,Transfer,10,21600.0,3,Tidak Laris
+242,Burger,22000,5,Kamis,QRIS,5,104500.0,2,Laris
+243,Mie Goreng,12000,4,Sabtu,Cash,5,45600.0,5,Tidak Laris
+244,Mie Goreng,12000,1,Kamis,Transfer,15,10200.0,3,Tidak Laris
+245,Nasi Goreng,15000,2,Kamis,Transfer,0,30000.0,5,Tidak Laris
+246,Gado-Gado,12000,5,Minggu,QRIS,10,54000.0,5,Laris
+247,Burger,22000,3,Sabtu,QRIS,10,59400.0,5,Tidak Laris
+248,Sate Ayam,20000,6,Rabu,Cash,15,102000.0,2,Laris
+249,Ayam Geprek,18000,5,Senin,Cash,5,85500.0,2,Laris
+250,Mie Goreng,12000,1,Selasa,QRIS,5,11400.0,1,Tidak Laris
+251,Mie Goreng,12000,7,Selasa,Transfer,5,79800.0,2,Laris
+252,Nasi Padang,20000,6,Sabtu,Transfer,5,114000.0,2,Laris
+253,Burger,22000,1,Rabu,QRIS,10,19800.0,4,Tidak Laris
+254,Rendang,25000,4,Rabu,QRIS,15,85000.0,4,Tidak Laris
+255,Gado-Gado,12000,5,Jumat,Cash,10,54000.0,5,Laris
+256,Nasi Padang,20000,1,Sabtu,Transfer,15,17000.0,5,Tidak Laris
+257,Gado-Gado,12000,5,Kamis,Cash,10,54000.0,2,Laris
+258,Soto Ayam,14000,1,Minggu,Cash,10,12600.0,3,Tidak Laris
+259,Burger,22000,8,Minggu,QRIS,10,158400.0,2,Laris
+260,Mie Goreng,12000,8,Selasa,QRIS,5,91200.0,2,Laris
+261,Rendang,25000,2,Selasa,Cash,10,45000.0,4,Tidak Laris
+262,Rendang,25000,5,Senin,Cash,0,125000.0,5,Laris
+263,Bakso,13000,10,Rabu,QRIS,15,110500.0,4,Laris
+264,Burger,22000,8,Senin,QRIS,0,176000.0,3,Laris
+265,Bakso,13000,6,Minggu,Transfer,15,66300.0,4,Laris
+266,Soto Ayam,14000,2,Minggu,Transfer,0,28000.0,5,Tidak Laris
+267,Gado-Gado,12000,7,Minggu,QRIS,10,75600.0,4,Laris
+268,Nasi Padang,20000,5,Sabtu,QRIS,10,90000.0,3,Laris
+269,Nasi Goreng,15000,7,Sabtu,Cash,10,94500.0,4,Laris
+270,Nasi Padang,20000,7,Sabtu,Transfer,10,126000.0,1,Laris
+271,Ayam Geprek,18000,4,Minggu,QRIS,15,61200.0,2,Tidak Laris
+272,Nasi Padang,20000,4,Kamis,Transfer,0,80000.0,2,Tidak Laris
+273,Bakso,13000,5,Jumat,Cash,15,55250.0,5,Laris
+274,Ayam Geprek,18000,7,Jumat,Transfer,10,113400.0,2,Laris
+275,Burger,22000,8,Sabtu,Cash,10,158400.0,3,Laris
+276,Bakso,13000,7,Kamis,Cash,10,81900.0,3,Laris
+277,Soto Ayam,14000,7,Kamis,QRIS,15,83300.0,1,Laris
+278,Soto Ayam,14000,5,Rabu,QRIS,15,59500.0,3,Laris
+279,Mie Goreng,12000,6,Rabu,Transfer,10,64800.0,4,Laris
+280,Ayam Geprek,18000,5,Minggu,QRIS,10,81000.0,3,Laris
+281,Ayam Geprek,18000,6,Minggu,QRIS,0,108000.0,5,Laris
+282,Nasi Goreng,15000,7,Rabu,Cash,5,99750.0,3,Laris
+283,Gado-Gado,12000,2,Minggu,Cash,5,22800.0,2,Tidak Laris
+284,Nasi Padang,20000,1,Minggu,Transfer,5,19000.0,4,Tidak Laris
+285,Rendang,25000,5,Sabtu,Cash,10,112500.0,3,Laris
+286,Soto Ayam,14000,10,Senin,QRIS,10,126000.0,3,Laris
+287,Nasi Goreng,15000,3,Minggu,QRIS,15,38250.0,2,Tidak Laris
+288,Rendang,25000,2,Senin,Cash,0,50000.0,4,Tidak Laris
+289,Bakso,13000,1,Jumat,QRIS,15,11050.0,3,Tidak Laris
+290,Soto Ayam,14000,3,Sabtu,Transfer,10,37800.0,4,Tidak Laris
+291,Burger,22000,1,Minggu,Transfer,5,20900.0,5,Tidak Laris
+292,Rendang,25000,10,Sabtu,Transfer,10,225000.0,4,Laris
+293,Bakso,13000,9,Rabu,Cash,0,117000.0,5,Laris
+294,Ayam Geprek,18000,8,Jumat,QRIS,15,122400.0,3,Laris
+295,Rendang,25000,5,Sabtu,Transfer,5,118750.0,4,Laris
+296,Gado-Gado,12000,3,Sabtu,QRIS,5,34200.0,4,Tidak Laris
+297,Nasi Padang,20000,6,Rabu,Transfer,0,120000.0,3,Laris
+298,Nasi Padang,20000,1,Senin,QRIS,10,18000.0,3,Tidak Laris
+299,Burger,22000,5,Sabtu,Cash,0,110000.0,4,Laris
+300,Sate Ayam,20000,4,Rabu,Cash,10,72000.0,5,Tidak Laris
+301,Sate Ayam,20000,4,Sabtu,QRIS,10,72000.0,1,Tidak Laris
+302,Sate Ayam,20000,4,Rabu,QRIS,10,72000.0,3,Tidak Laris
+303,Mie Goreng,12000,7,Sabtu,QRIS,0,84000.0,4,Laris
+304,Burger,22000,3,Senin,Transfer,15,56100.0,5,Tidak Laris
+305,Nasi Goreng,15000,6,Minggu,Cash,5,85500.0,2,Laris
+306,Sate Ayam,20000,6,Minggu,QRIS,5,114000.0,2,Laris
+307,Ayam Geprek,18000,5,Jumat,QRIS,15,76500.0,3,Laris
+308,Ayam Geprek,18000,2,Rabu,Transfer,10,32400.0,4,Tidak Laris
+309,Nasi Goreng,15000,5,Sabtu,QRIS,10,67500.0,5,Laris
+310,Rendang,25000,7,Kamis,Cash,15,148750.0,3,Laris
+311,Ayam Geprek,18000,8,Senin,Transfer,5,136800.0,3,Laris
+312,Rendang,25000,1,Kamis,Cash,15,21250.0,3,Tidak Laris
+313,Nasi Goreng,15000,8,Rabu,Transfer,15,102000.0,3,Laris
+314,Bakso,13000,9,Minggu,Cash,10,105300.0,5,Laris
+315,Gado-Gado,12000,3,Senin,Transfer,5,34200.0,5,Tidak Laris
+316,Soto Ayam,14000,5,Minggu,Cash,15,59500.0,2,Laris
+317,Ayam Geprek,18000,6,Minggu,Cash,15,91800.0,3,Laris
+318,Bakso,13000,10,Minggu,QRIS,5,123500.0,4,Laris
+319,Burger,22000,8,Senin,Cash,10,158400.0,3,Laris
+320,Bakso,13000,5,Selasa,Cash,10,58500.0,4,Laris
+321,Burger,22000,1,Minggu,QRIS,5,20900.0,2,Tidak Laris
+322,Rendang,25000,7,Rabu,Transfer,15,148750.0,1,Laris
+323,Mie Goreng,12000,4,Senin,Cash,10,43200.0,3,Tidak Laris
+324,Bakso,13000,9,Kamis,QRIS,0,117000.0,5,Laris
+325,Nasi Padang,20000,1,Sabtu,Cash,0,20000.0,1,Tidak Laris
+326,Sate Ayam,20000,9,Kamis,QRIS,15,153000.0,1,Laris
+327,Bakso,13000,7,Senin,QRIS,10,81900.0,5,Laris
+328,Burger,22000,6,Senin,QRIS,0,132000.0,1,Laris
+329,Nasi Goreng,15000,3,Jumat,Cash,15,38250.0,3,Tidak Laris
+330,Rendang,25000,4,Senin,Transfer,5,95000.0,3,Tidak Laris
+331,Nasi Goreng,15000,1,Sabtu,Transfer,10,13500.0,1,Tidak Laris
+332,Rendang,25000,9,Selasa,QRIS,15,191250.0,4,Laris
+333,Sate Ayam,20000,6,Selasa,Cash,5,114000.0,4,Laris
+334,Gado-Gado,12000,10,Rabu,QRIS,0,120000.0,2,Laris
+335,Rendang,25000,9,Rabu,Cash,10,202500.0,2,Laris
+336,Ayam Geprek,18000,4,Jumat,QRIS,5,68400.0,3,Tidak Laris
+337,Sate Ayam,20000,1,Sabtu,Transfer,15,17000.0,3,Tidak Laris
+338,Burger,22000,9,Jumat,QRIS,0,198000.0,3,Laris
+339,Burger,22000,2,Jumat,QRIS,15,37400.0,5,Tidak Laris
+340,Nasi Goreng,15000,1,Senin,Transfer,5,14250.0,3,Tidak Laris
+341,Sate Ayam,20000,3,Minggu,Cash,0,60000.0,1,Tidak Laris
+342,Mie Goreng,12000,9,Senin,Cash,0,108000.0,1,Laris
+343,Nasi Padang,20000,8,Rabu,Transfer,10,144000.0,3,Laris
+344,Mie Goreng,12000,6,Senin,Transfer,10,64800.0,5,Laris
+345,Bakso,13000,9,Senin,Cash,5,111150.0,1,Laris
+346,Rendang,25000,9,Senin,Transfer,5,213750.0,1,Laris
+347,Nasi Goreng,15000,1,Kamis,Cash,5,14250.0,1,Tidak Laris
+348,Rendang,25000,5,Senin,Cash,5,118750.0,2,Laris
+349,Nasi Goreng,15000,3,Selasa,Transfer,5,42750.0,1,Tidak Laris
+350,Nasi Padang,20000,2,Rabu,QRIS,0,40000.0,4,Tidak Laris
+351,Burger,22000,3,Minggu,Transfer,5,62700.0,2,Tidak Laris
+352,Sate Ayam,20000,5,Senin,Transfer,5,95000.0,4,Laris
+353,Sate Ayam,20000,5,Minggu,QRIS,0,100000.0,4,Laris
+354,Gado-Gado,12000,9,Selasa,Transfer,5,102600.0,5,Laris
+355,Mie Goreng,12000,1,Minggu,QRIS,15,10200.0,5,Tidak Laris
+356,Rendang,25000,9,Minggu,Transfer,5,213750.0,2,Laris
+357,Bakso,13000,5,Sabtu,Cash,10,58500.0,3,Laris
+358,Mie Goreng,12000,10,Sabtu,Cash,0,120000.0,4,Laris
+359,Burger,22000,8,Rabu,Transfer,5,167200.0,3,Laris
+360,Ayam Geprek,18000,9,Minggu,Cash,5,153900.0,3,Laris
+361,Ayam Geprek,18000,5,Sabtu,QRIS,5,85500.0,2,Laris
+362,Burger,22000,5,Rabu,Cash,0,110000.0,1,Laris
+363,Nasi Padang,20000,9,Minggu,Transfer,15,153000.0,2,Laris
+364,Sate Ayam,20000,4,Sabtu,Transfer,15,68000.0,3,Tidak Laris
+365,Gado-Gado,12000,7,Rabu,Transfer,10,75600.0,5,Laris
+366,Mie Goreng,12000,2,Kamis,Cash,15,20400.0,3,Tidak Laris
+367,Soto Ayam,14000,2,Minggu,QRIS,0,28000.0,1,Tidak Laris
+368,Rendang,25000,5,Selasa,Cash,10,112500.0,5,Laris
+369,Gado-Gado,12000,4,Sabtu,Cash,5,45600.0,2,Tidak Laris
+370,Gado-Gado,12000,7,Minggu,QRIS,0,84000.0,1,Laris
+371,Burger,22000,9,Selasa,Transfer,10,178200.0,2,Laris
+372,Gado-Gado,12000,1,Jumat,Cash,5,11400.0,4,Tidak Laris
+373,Rendang,25000,1,Rabu,Cash,15,21250.0,2,Tidak Laris
+374,Bakso,13000,1,Senin,QRIS,10,11700.0,1,Tidak Laris
+375,Soto Ayam,14000,8,Selasa,QRIS,5,106400.0,3,Laris
+376,Sate Ayam,20000,2,Sabtu,QRIS,15,34000.0,4,Tidak Laris
+377,Gado-Gado,12000,6,Kamis,Cash,0,72000.0,3,Laris
+378,Rendang,25000,4,Sabtu,Transfer,10,90000.0,1,Tidak Laris
+379,Soto Ayam,14000,6,Sabtu,Cash,5,79800.0,3,Laris
+380,Nasi Goreng,15000,7,Jumat,Transfer,15,89250.0,4,Laris
+381,Sate Ayam,20000,1,Rabu,Cash,10,18000.0,4,Tidak Laris
+382,Sate Ayam,20000,8,Minggu,Transfer,0,160000.0,3,Laris
+383,Sate Ayam,20000,6,Selasa,QRIS,0,120000.0,3,Laris
+384,Rendang,25000,10,Kamis,Cash,5,237500.0,2,Laris
+385,Nasi Padang,20000,1,Rabu,Transfer,5,19000.0,1,Tidak Laris
+386,Mie Goreng,12000,7,Kamis,QRIS,10,75600.0,5,Laris
+387,Nasi Padang,20000,4,Selasa,Cash,10,72000.0,5,Tidak Laris
+388,Soto Ayam,14000,2,Rabu,Transfer,0,28000.0,4,Tidak Laris
+389,Gado-Gado,12000,7,Minggu,QRIS,0,84000.0,4,Laris
+390,Sate Ayam,20000,2,Senin,QRIS,0,40000.0,3,Tidak Laris
+391,Soto Ayam,14000,5,Senin,QRIS,0,70000.0,4,Laris
+392,Sate Ayam,20000,8,Jumat,Cash,0,160000.0,4,Laris
+393,Soto Ayam,14000,4,Selasa,Cash,10,50400.0,3,Tidak Laris
+394,Soto Ayam,14000,3,Kamis,Transfer,15,35700.0,1,Tidak Laris
+395,Ayam Geprek,18000,3,Minggu,QRIS,10,48600.0,3,Tidak Laris
+396,Soto Ayam,14000,4,Senin,QRIS,15,47600.0,2,Tidak Laris
+397,Mie Goreng,12000,3,Senin,Cash,10,32400.0,4,Tidak Laris
+398,Burger,22000,3,Minggu,QRIS,5,62700.0,2,Tidak Laris
+399,Burger,22000,9,Selasa,Cash,0,198000.0,4,Laris
+400,Rendang,25000,5,Senin,Cash,15,106250.0,4,Laris
+401,Ayam Geprek,18000,6,Rabu,Transfer,5,102600.0,2,Laris
+402,Mie Goreng,12000,3,Rabu,Transfer,0,36000.0,4,Tidak Laris
+403,Mie Goreng,12000,1,Sabtu,QRIS,15,10200.0,4,Tidak Laris
+404,Ayam Geprek,18000,5,Rabu,QRIS,0,90000.0,2,Laris
+405,Bakso,13000,8,Selasa,Transfer,0,104000.0,5,Laris
+406,Gado-Gado,12000,2,Selasa,Transfer,5,22800.0,5,Tidak Laris
+407,Burger,22000,10,Senin,Transfer,15,187000.0,2,Laris
+408,Gado-Gado,12000,8,Minggu,Transfer,5,91200.0,5,Laris
+409,Nasi Padang,20000,10,Senin,Cash,10,180000.0,2,Laris
+410,Mie Goreng,12000,8,Senin,Cash,0,96000.0,5,Laris
+411,Rendang,25000,5,Minggu,QRIS,0,125000.0,4,Laris
+412,Gado-Gado,12000,6,Sabtu,Transfer,15,61200.0,4,Laris
+413,Bakso,13000,8,Jumat,Transfer,10,93600.0,3,Laris
+414,Sate Ayam,20000,5,Sabtu,Transfer,10,90000.0,2,Laris
+415,Sate Ayam,20000,10,Senin,Transfer,0,200000.0,2,Laris
+416,Sate Ayam,20000,7,Selasa,Transfer,0,140000.0,4,Laris
+417,Bakso,13000,10,Jumat,Transfer,5,123500.0,4,Laris
+418,Bakso,13000,7,Minggu,Cash,0,91000.0,3,Laris
+419,Ayam Geprek,18000,4,Senin,QRIS,10,64800.0,2,Tidak Laris
+420,Mie Goreng,12000,3,Sabtu,QRIS,15,30600.0,4,Tidak Laris
+421,Bakso,13000,5,Minggu,Cash,5,61750.0,2,Laris
+422,Nasi Goreng,15000,3,Sabtu,Transfer,5,42750.0,2,Tidak Laris
+423,Nasi Padang,20000,3,Sabtu,Transfer,0,60000.0,1,Tidak Laris
+424,Gado-Gado,12000,1,Selasa,QRIS,5,11400.0,5,Tidak Laris
+425,Nasi Padang,20000,9,Kamis,Transfer,10,162000.0,2,Laris
+426,Bakso,13000,9,Sabtu,Cash,15,99450.0,2,Laris
+427,Rendang,25000,3,Jumat,QRIS,15,63750.0,2,Tidak Laris
+428,Rendang,25000,6,Jumat,Cash,0,150000.0,1,Laris
+429,Rendang,25000,6,Rabu,Cash,15,127500.0,2,Laris
+430,Sate Ayam,20000,10,Rabu,Cash,5,190000.0,5,Laris
+431,Ayam Geprek,18000,2,Rabu,Cash,5,34200.0,3,Tidak Laris
+432,Soto Ayam,14000,8,Senin,QRIS,0,112000.0,4,Laris
+433,Nasi Padang,20000,8,Jumat,Cash,0,160000.0,5,Laris
+434,Gado-Gado,12000,6,Senin,Cash,5,68400.0,5,Laris
+435,Mie Goreng,12000,2,Minggu,QRIS,0,24000.0,3,Tidak Laris
+436,Nasi Padang,20000,1,Senin,Cash,10,18000.0,2,Tidak Laris
+437,Rendang,25000,3,Minggu,Cash,0,75000.0,5,Tidak Laris
+438,Mie Goreng,12000,1,Senin,QRIS,0,12000.0,1,Tidak Laris
+439,Soto Ayam,14000,6,Sabtu,QRIS,0,84000.0,1,Laris
+440,Sate Ayam,20000,1,Selasa,QRIS,0,20000.0,3,Tidak Laris
+441,Bakso,13000,6,Jumat,QRIS,0,78000.0,3,Laris
+442,Nasi Goreng,15000,9,Jumat,Transfer,10,121500.0,2,Laris
+443,Nasi Goreng,15000,9,Rabu,QRIS,10,121500.0,1,Laris
+444,Nasi Goreng,15000,3,Kamis,QRIS,0,45000.0,1,Tidak Laris
+445,Nasi Padang,20000,6,Kamis,Cash,15,102000.0,4,Laris
+446,Nasi Goreng,15000,9,Senin,Cash,5,128250.0,1,Laris
+447,Burger,22000,8,Selasa,QRIS,0,176000.0,4,Laris
+448,Soto Ayam,14000,1,Senin,Cash,15,11900.0,5,Tidak Laris
+449,Soto Ayam,14000,3,Minggu,Transfer,15,35700.0,2,Tidak Laris
+450,Burger,22000,6,Rabu,Transfer,0,132000.0,5,Laris
+451,Bakso,13000,3,Minggu,Transfer,5,37050.0,2,Tidak Laris
+452,Nasi Goreng,15000,5,Minggu,Cash,15,63750.0,4,Laris
+453,Sate Ayam,20000,10,Kamis,Transfer,10,180000.0,2,Laris
+454,Nasi Goreng,15000,6,Jumat,Transfer,15,76500.0,3,Laris
+455,Rendang,25000,9,Jumat,Transfer,0,225000.0,4,Laris
+456,Soto Ayam,14000,5,Selasa,Cash,10,63000.0,3,Laris
+457,Gado-Gado,12000,6,Selasa,QRIS,5,68400.0,4,Laris
+458,Nasi Goreng,15000,10,Sabtu,Cash,10,135000.0,3,Laris
+459,Ayam Geprek,18000,7,Jumat,Transfer,0,126000.0,5,Laris
+460,Soto Ayam,14000,1,Rabu,Transfer,10,12600.0,3,Tidak Laris
+461,Bakso,13000,4,Kamis,QRIS,10,46800.0,2,Tidak Laris
+462,Ayam Geprek,18000,10,Sabtu,QRIS,10,162000.0,4,Laris
+463,Bakso,13000,10,Selasa,Transfer,0,130000.0,5,Laris
+464,Soto Ayam,14000,10,Senin,Cash,0,140000.0,2,Laris
+465,Burger,22000,5,Kamis,Cash,5,104500.0,5,Laris
+466,Nasi Padang,20000,2,Senin,Transfer,10,36000.0,5,Tidak Laris
+467,Ayam Geprek,18000,7,Jumat,QRIS,5,119700.0,3,Laris
+468,Gado-Gado,12000,8,Senin,QRIS,10,86400.0,3,Laris
+469,Nasi Goreng,15000,6,Kamis,QRIS,10,81000.0,5,Laris
+470,Ayam Geprek,18000,6,Sabtu,Cash,5,102600.0,3,Laris
+471,Burger,22000,9,Minggu,Transfer,15,168300.0,5,Laris
+472,Bakso,13000,8,Jumat,QRIS,5,98800.0,3,Laris
+473,Bakso,13000,8,Rabu,Cash,0,104000.0,2,Laris
+474,Mie Goreng,12000,3,Jumat,Cash,0,36000.0,3,Tidak Laris
+475,Soto Ayam,14000,10,Minggu,Transfer,15,119000.0,1,Laris
+476,Soto Ayam,14000,4,Kamis,Cash,10,50400.0,1,Tidak Laris
+477,Mie Goreng,12000,2,Sabtu,Cash,0,24000.0,3,Tidak Laris
+478,Mie Goreng,12000,2,Jumat,QRIS,10,21600.0,4,Tidak Laris
+479,Nasi Goreng,15000,9,Minggu,QRIS,15,114750.0,1,Laris
+480,Sate Ayam,20000,1,Kamis,Cash,5,19000.0,1,Tidak Laris
+481,Rendang,25000,4,Sabtu,QRIS,10,90000.0,1,Tidak Laris
+482,Sate Ayam,20000,8,Rabu,QRIS,10,144000.0,2,Laris
+483,Burger,22000,4,Rabu,QRIS,15,74800.0,2,Tidak Laris
+484,Gado-Gado,12000,1,Selasa,Cash,5,11400.0,2,Tidak Laris
+485,Rendang,25000,6,Minggu,Transfer,0,150000.0,2,Laris
+486,Nasi Goreng,15000,6,Selasa,Transfer,15,76500.0,3,Laris
+487,Burger,22000,6,Selasa,Transfer,5,125400.0,4,Laris
+488,Bakso,13000,7,Selasa,Cash,5,86450.0,3,Laris
+489,Gado-Gado,12000,4,Rabu,Transfer,15,40800.0,5,Tidak Laris
+490,Gado-Gado,12000,4,Minggu,Transfer,10,43200.0,1,Tidak Laris
+491,Bakso,13000,4,Sabtu,Transfer,0,52000.0,4,Tidak Laris
+492,Soto Ayam,14000,2,Minggu,Transfer,0,28000.0,4,Tidak Laris
+493,Rendang,25000,7,Selasa,Cash,0,175000.0,3,Laris
+494,Mie Goreng,12000,7,Senin,QRIS,5,79800.0,3,Laris
+495,Nasi Padang,20000,1,Minggu,QRIS,0,20000.0,2,Tidak Laris
+496,Gado-Gado,12000,8,Rabu,Cash,10,86400.0,2,Laris
+497,Mie Goreng,12000,4,Senin,Cash,15,40800.0,5,Tidak Laris
+498,Nasi Goreng,15000,6,Jumat,Transfer,5,85500.0,5,Laris
+499,Burger,22000,3,Minggu,Cash,10,59400.0,3,Tidak Laris
+500,Sate Ayam,20000,10,Sabtu,Transfer,0,200000.0,3,Laris
+501,Ayam Geprek,18000,8,Minggu,Transfer,0,144000.0,1,Laris
+502,Bakso,13000,2,Minggu,QRIS,10,23400.0,1,Tidak Laris
+503,Gado-Gado,12000,2,Selasa,Cash,10,21600.0,2,Tidak Laris
+504,Burger,22000,6,Senin,Cash,10,118800.0,4,Laris
+505,Nasi Padang,20000,5,Senin,Cash,0,100000.0,5,Laris
+506,Nasi Goreng,15000,9,Selasa,Cash,0,135000.0,1,Laris
+507,Nasi Padang,20000,10,Minggu,Cash,15,170000.0,3,Laris
+508,Bakso,13000,9,Senin,Cash,5,111150.0,3,Laris
+509,Nasi Goreng,15000,5,Selasa,Transfer,0,75000.0,1,Laris
+510,Rendang,25000,5,Selasa,Cash,5,118750.0,1,Laris
+511,Bakso,13000,6,Selasa,Transfer,15,66300.0,4,Laris
+512,Bakso,13000,9,Senin,QRIS,5,111150.0,2,Laris
+513,Nasi Padang,20000,4,Sabtu,Cash,10,72000.0,2,Tidak Laris
+514,Bakso,13000,4,Minggu,Transfer,5,49400.0,1,Tidak Laris
+515,Mie Goreng,12000,5,Jumat,Transfer,5,57000.0,1,Laris
+516,Gado-Gado,12000,6,Selasa,QRIS,5,68400.0,3,Laris
+517,Nasi Padang,20000,8,Rabu,Transfer,0,160000.0,2,Laris
+518,Sate Ayam,20000,3,Jumat,QRIS,0,60000.0,5,Tidak Laris
+519,Soto Ayam,14000,8,Kamis,Cash,15,95200.0,2,Laris
+520,Burger,22000,8,Jumat,Transfer,0,176000.0,4,Laris
+521,Gado-Gado,12000,2,Selasa,QRIS,10,21600.0,2,Tidak Laris
+522,Mie Goreng,12000,5,Minggu,Transfer,10,54000.0,2,Laris
+523,Nasi Padang,20000,3,Selasa,Transfer,5,57000.0,2,Tidak Laris
+524,Nasi Goreng,15000,9,Sabtu,Transfer,15,114750.0,2,Laris
+525,Mie Goreng,12000,1,Rabu,QRIS,0,12000.0,5,Tidak Laris
+526,Ayam Geprek,18000,9,Kamis,Transfer,15,137700.0,5,Laris
+527,Nasi Padang,20000,5,Rabu,Cash,10,90000.0,5,Laris
+528,Gado-Gado,12000,3,Jumat,Cash,5,34200.0,4,Tidak Laris
+529,Burger,22000,4,Senin,Transfer,5,83600.0,4,Tidak Laris
+530,Nasi Padang,20000,1,Rabu,Transfer,5,19000.0,2,Tidak Laris
+531,Sate Ayam,20000,7,Senin,Transfer,15,119000.0,5,Laris
+532,Bakso,13000,5,Senin,QRIS,0,65000.0,5,Laris
+533,Mie Goreng,12000,3,Jumat,QRIS,15,30600.0,5,Tidak Laris
+534,Burger,22000,6,Kamis,Cash,5,125400.0,5,Laris
+535,Soto Ayam,14000,4,Jumat,Cash,5,53200.0,1,Tidak Laris
+536,Nasi Goreng,15000,7,Selasa,Transfer,15,89250.0,5,Laris
+537,Bakso,13000,2,Jumat,Cash,15,22100.0,1,Tidak Laris
+538,Ayam Geprek,18000,2,Minggu,Cash,10,32400.0,4,Tidak Laris
+539,Burger,22000,2,Rabu,Cash,5,41800.0,3,Tidak Laris
+540,Mie Goreng,12000,6,Jumat,Transfer,15,61200.0,3,Laris
+541,Burger,22000,8,Senin,Cash,0,176000.0,5,Laris
+542,Bakso,13000,10,Jumat,Transfer,10,117000.0,5,Laris
+543,Nasi Padang,20000,1,Selasa,QRIS,10,18000.0,5,Tidak Laris
+544,Sate Ayam,20000,4,Minggu,Transfer,0,80000.0,2,Tidak Laris
+545,Ayam Geprek,18000,1,Kamis,Cash,10,16200.0,2,Tidak Laris
+546,Rendang,25000,9,Minggu,Transfer,15,191250.0,2,Laris
+547,Ayam Geprek,18000,10,Jumat,Transfer,10,162000.0,4,Laris
+548,Soto Ayam,14000,7,Minggu,Cash,10,88200.0,2,Laris
+549,Bakso,13000,1,Sabtu,Cash,10,11700.0,1,Tidak Laris
+550,Soto Ayam,14000,10,Sabtu,Cash,0,140000.0,5,Laris
+551,Gado-Gado,12000,8,Selasa,Cash,10,86400.0,2,Laris
+552,Rendang,25000,10,Selasa,Transfer,10,225000.0,2,Laris
+553,Gado-Gado,12000,2,Sabtu,Cash,5,22800.0,3,Tidak Laris
+554,Nasi Padang,20000,8,Jumat,QRIS,5,152000.0,3,Laris
+555,Mie Goreng,12000,8,Jumat,Cash,15,81600.0,3,Laris
+556,Burger,22000,8,Rabu,QRIS,5,167200.0,5,Laris
+557,Soto Ayam,14000,4,Minggu,Transfer,5,53200.0,2,Tidak Laris
+558,Gado-Gado,12000,1,Minggu,Transfer,0,12000.0,2,Tidak Laris
+559,Gado-Gado,12000,6,Jumat,QRIS,0,72000.0,2,Laris
+560,Bakso,13000,5,Senin,Cash,15,55250.0,2,Laris
+561,Bakso,13000,8,Rabu,Cash,10,93600.0,3,Laris
+562,Burger,22000,8,Kamis,QRIS,5,167200.0,3,Laris
+563,Ayam Geprek,18000,8,Senin,Transfer,5,136800.0,3,Laris
+564,Mie Goreng,12000,4,Kamis,Transfer,5,45600.0,3,Tidak Laris
+565,Ayam Geprek,18000,5,Senin,Transfer,10,81000.0,1,Laris
+566,Mie Goreng,12000,5,Rabu,Transfer,0,60000.0,5,Laris
+567,Burger,22000,4,Jumat,Transfer,15,74800.0,5,Tidak Laris
+568,Rendang,25000,9,Kamis,QRIS,15,191250.0,2,Laris
+569,Gado-Gado,12000,1,Senin,QRIS,10,10800.0,1,Tidak Laris
+570,Nasi Goreng,15000,2,Senin,Transfer,0,30000.0,2,Tidak Laris
+571,Soto Ayam,14000,6,Jumat,QRIS,5,79800.0,5,Laris
+572,Mie Goreng,12000,5,Kamis,QRIS,10,54000.0,4,Laris
+573,Gado-Gado,12000,5,Rabu,QRIS,15,51000.0,5,Laris
+574,Bakso,13000,6,Selasa,Cash,0,78000.0,2,Laris
+575,Nasi Goreng,15000,3,Rabu,Cash,15,38250.0,5,Tidak Laris
+576,Rendang,25000,10,Kamis,QRIS,15,212500.0,2,Laris
+577,Burger,22000,10,Sabtu,Cash,10,198000.0,5,Laris
+578,Gado-Gado,12000,9,Sabtu,QRIS,15,91800.0,1,Laris
+579,Mie Goreng,12000,1,Rabu,QRIS,5,11400.0,5,Tidak Laris
+580,Bakso,13000,1,Minggu,Cash,10,11700.0,5,Tidak Laris
+581,Gado-Gado,12000,7,Selasa,Transfer,5,79800.0,5,Laris
+582,Sate Ayam,20000,1,Rabu,Cash,0,20000.0,5,Tidak Laris
+583,Nasi Goreng,15000,8,Jumat,Cash,15,102000.0,5,Laris
+584,Mie Goreng,12000,7,Rabu,Transfer,0,84000.0,2,Laris
+585,Nasi Padang,20000,1,Jumat,Transfer,0,20000.0,1,Tidak Laris
+586,Ayam Geprek,18000,2,Minggu,Transfer,15,30600.0,4,Tidak Laris
+587,Ayam Geprek,18000,3,Rabu,QRIS,10,48600.0,3,Tidak Laris
+588,Mie Goreng,12000,5,Kamis,QRIS,0,60000.0,2,Laris
+589,Gado-Gado,12000,5,Kamis,Transfer,0,60000.0,2,Laris
+590,Nasi Padang,20000,7,Rabu,QRIS,15,119000.0,1,Laris
+591,Ayam Geprek,18000,3,Jumat,Transfer,0,54000.0,3,Tidak Laris
+592,Rendang,25000,1,Rabu,Cash,15,21250.0,3,Tidak Laris
+593,Rendang,25000,7,Minggu,QRIS,0,175000.0,3,Laris
+594,Bakso,13000,1,Kamis,Cash,10,11700.0,3,Tidak Laris
+595,Sate Ayam,20000,3,Selasa,QRIS,15,51000.0,3,Tidak Laris
+596,Gado-Gado,12000,7,Rabu,Cash,10,75600.0,4,Laris
+597,Rendang,25000,6,Rabu,Cash,5,142500.0,4,Laris
+598,Soto Ayam,14000,9,Senin,Transfer,15,107100.0,5,Laris
+599,Sate Ayam,20000,3,Rabu,Transfer,10,54000.0,4,Tidak Laris
+600,Sate Ayam,20000,3,Selasa,QRIS,0,60000.0,3,Tidak Laris
+601,Ayam Geprek,18000,5,Senin,Cash,15,76500.0,1,Laris
+602,Ayam Geprek,18000,6,Jumat,Cash,5,102600.0,3,Laris
+603,Mie Goreng,12000,10,Jumat,Transfer,10,108000.0,4,Laris
+604,Nasi Goreng,15000,4,Kamis,Transfer,5,57000.0,5,Tidak Laris
+605,Gado-Gado,12000,7,Jumat,Transfer,10,75600.0,5,Laris
+606,Gado-Gado,12000,7,Sabtu,QRIS,15,71400.0,1,Laris
+607,Ayam Geprek,18000,5,Selasa,QRIS,10,81000.0,2,Laris
+608,Burger,22000,3,Minggu,Transfer,5,62700.0,4,Tidak Laris
+609,Ayam Geprek,18000,7,Rabu,QRIS,5,119700.0,4,Laris
+610,Gado-Gado,12000,1,Rabu,Cash,5,11400.0,3,Tidak Laris
+611,Mie Goreng,12000,6,Sabtu,Transfer,5,68400.0,4,Laris
+612,Nasi Padang,20000,3,Jumat,Cash,5,57000.0,1,Tidak Laris
+613,Mie Goreng,12000,1,Minggu,Cash,5,11400.0,4,Tidak Laris
+614,Rendang,25000,4,Sabtu,Cash,10,90000.0,4,Tidak Laris
+615,Nasi Goreng,15000,5,Selasa,Transfer,10,67500.0,5,Laris
+616,Burger,22000,6,Rabu,Transfer,0,132000.0,1,Laris
+617,Burger,22000,1,Selasa,QRIS,0,22000.0,5,Tidak Laris
+618,Nasi Padang,20000,8,Kamis,Transfer,5,152000.0,1,Laris
+619,Soto Ayam,14000,1,Minggu,Transfer,10,12600.0,2,Tidak Laris
+620,Sate Ayam,20000,8,Senin,Cash,10,144000.0,5,Laris
+621,Mie Goreng,12000,3,Senin,Cash,10,32400.0,3,Tidak Laris
+622,Ayam Geprek,18000,10,Selasa,Cash,10,162000.0,2,Laris
+623,Nasi Goreng,15000,7,Sabtu,QRIS,15,89250.0,1,Laris
+624,Ayam Geprek,18000,8,Kamis,Transfer,10,129600.0,2,Laris
+625,Nasi Padang,20000,2,Kamis,QRIS,5,38000.0,2,Tidak Laris
+626,Burger,22000,10,Selasa,Cash,5,209000.0,2,Laris
+627,Burger,22000,3,Sabtu,Transfer,15,56100.0,1,Tidak Laris
+628,Soto Ayam,14000,9,Rabu,Transfer,5,119700.0,3,Laris
+629,Mie Goreng,12000,2,Rabu,QRIS,5,22800.0,3,Tidak Laris
+630,Burger,22000,8,Minggu,QRIS,0,176000.0,1,Laris
+631,Burger,22000,6,Jumat,QRIS,10,118800.0,4,Laris
+632,Nasi Goreng,15000,9,Jumat,Transfer,10,121500.0,3,Laris
+633,Sate Ayam,20000,10,Selasa,Cash,10,180000.0,2,Laris
+634,Bakso,13000,4,Senin,Transfer,15,44200.0,3,Tidak Laris
+635,Burger,22000,2,Selasa,Cash,10,39600.0,2,Tidak Laris
+636,Sate Ayam,20000,5,Senin,Transfer,0,100000.0,2,Laris
+637,Nasi Padang,20000,6,Kamis,Transfer,10,108000.0,4,Laris
+638,Ayam Geprek,18000,1,Jumat,Cash,15,15300.0,1,Tidak Laris
+639,Ayam Geprek,18000,9,Minggu,Cash,0,162000.0,3,Laris
+640,Nasi Padang,20000,4,Senin,Cash,5,76000.0,2,Tidak Laris
+641,Soto Ayam,14000,8,Minggu,Transfer,15,95200.0,1,Laris
+642,Ayam Geprek,18000,9,Selasa,Transfer,0,162000.0,2,Laris
+643,Sate Ayam,20000,4,Sabtu,Transfer,10,72000.0,2,Tidak Laris
+644,Nasi Goreng,15000,9,Kamis,Transfer,15,114750.0,2,Laris
+645,Soto Ayam,14000,5,Kamis,Cash,10,63000.0,3,Laris
+646,Ayam Geprek,18000,7,Selasa,Transfer,5,119700.0,5,Laris
+647,Bakso,13000,1,Senin,QRIS,5,12350.0,4,Tidak Laris
+648,Bakso,13000,2,Jumat,Transfer,10,23400.0,3,Tidak Laris
+649,Ayam Geprek,18000,7,Sabtu,Transfer,10,113400.0,1,Laris
+650,Mie Goreng,12000,8,Selasa,Transfer,5,91200.0,2,Laris
+651,Ayam Geprek,18000,5,Senin,QRIS,0,90000.0,4,Laris
+652,Burger,22000,2,Kamis,Transfer,10,39600.0,5,Tidak Laris
+653,Bakso,13000,4,Minggu,Cash,0,52000.0,3,Tidak Laris
+654,Nasi Goreng,15000,2,Selasa,QRIS,10,27000.0,3,Tidak Laris
+655,Bakso,13000,2,Minggu,Cash,0,26000.0,4,Tidak Laris
+656,Gado-Gado,12000,7,Minggu,QRIS,10,75600.0,4,Laris
+657,Soto Ayam,14000,6,Kamis,Transfer,5,79800.0,1,Laris
+658,Sate Ayam,20000,9,Kamis,QRIS,10,162000.0,2,Laris
+659,Sate Ayam,20000,8,Kamis,Transfer,0,160000.0,2,Laris
+660,Ayam Geprek,18000,4,Kamis,Cash,10,64800.0,1,Tidak Laris
+661,Rendang,25000,4,Sabtu,Cash,15,85000.0,3,Tidak Laris
+662,Ayam Geprek,18000,9,Jumat,Cash,0,162000.0,2,Laris
+663,Bakso,13000,2,Jumat,Transfer,5,24700.0,5,Tidak Laris
+664,Nasi Padang,20000,3,Jumat,Transfer,0,60000.0,2,Tidak Laris
+665,Soto Ayam,14000,9,Senin,QRIS,5,119700.0,1,Laris
+666,Sate Ayam,20000,6,Sabtu,Cash,0,120000.0,5,Laris
+667,Nasi Goreng,15000,3,Kamis,Transfer,10,40500.0,5,Tidak Laris
+668,Soto Ayam,14000,3,Rabu,QRIS,5,39900.0,1,Tidak Laris
+669,Mie Goreng,12000,7,Jumat,Cash,15,71400.0,3,Laris
+670,Soto Ayam,14000,9,Rabu,Cash,10,113400.0,1,Laris
+671,Nasi Padang,20000,8,Selasa,QRIS,10,144000.0,2,Laris
+672,Nasi Padang,20000,8,Kamis,Transfer,15,136000.0,4,Laris
+673,Sate Ayam,20000,2,Rabu,Transfer,15,34000.0,2,Tidak Laris
+674,Nasi Goreng,15000,1,Sabtu,Cash,15,12750.0,5,Tidak Laris
+675,Rendang,25000,8,Minggu,Cash,15,170000.0,1,Laris
+676,Sate Ayam,20000,10,Selasa,Cash,10,180000.0,5,Laris
+677,Mie Goreng,12000,3,Sabtu,Transfer,10,32400.0,2,Tidak Laris
+678,Mie Goreng,12000,8,Sabtu,QRIS,5,91200.0,5,Laris
+679,Gado-Gado,12000,3,Kamis,Cash,10,32400.0,2,Tidak Laris
+680,Bakso,13000,3,Kamis,QRIS,5,37050.0,1,Tidak Laris
+681,Nasi Goreng,15000,1,Kamis,QRIS,0,15000.0,1,Tidak Laris
+682,Burger,22000,2,Selasa,QRIS,10,39600.0,4,Tidak Laris
+683,Nasi Goreng,15000,7,Minggu,Cash,5,99750.0,4,Laris
+684,Ayam Geprek,18000,2,Kamis,Cash,15,30600.0,3,Tidak Laris
+685,Soto Ayam,14000,6,Jumat,QRIS,5,79800.0,3,Laris
+686,Mie Goreng,12000,8,Senin,Cash,5,91200.0,3,Laris
+687,Soto Ayam,14000,10,Kamis,Cash,15,119000.0,2,Laris
+688,Bakso,13000,5,Selasa,Transfer,15,55250.0,5,Laris
+689,Sate Ayam,20000,7,Kamis,Cash,15,119000.0,2,Laris
+690,Rendang,25000,4,Minggu,Cash,0,100000.0,3,Tidak Laris
+691,Ayam Geprek,18000,8,Jumat,QRIS,0,144000.0,4,Laris
+692,Rendang,25000,2,Senin,Transfer,0,50000.0,1,Tidak Laris
+693,Nasi Padang,20000,7,Kamis,Transfer,10,126000.0,5,Laris
+694,Sate Ayam,20000,5,Senin,Cash,10,90000.0,1,Laris
+695,Mie Goreng,12000,10,Sabtu,Cash,0,120000.0,4,Laris
+696,Nasi Goreng,15000,1,Kamis,Transfer,15,12750.0,5,Tidak Laris
+697,Bakso,13000,9,Senin,QRIS,10,105300.0,4,Laris
+698,Mie Goreng,12000,9,Sabtu,Cash,15,91800.0,1,Laris
+699,Gado-Gado,12000,10,Jumat,Cash,0,120000.0,1,Laris
+700,Gado-Gado,12000,8,Selasa,QRIS,0,96000.0,5,Laris
+701,Ayam Geprek,18000,1,Senin,QRIS,0,18000.0,2,Tidak Laris
+702,Nasi Goreng,15000,3,Selasa,Cash,10,40500.0,3,Tidak Laris
+703,Burger,22000,9,Rabu,Transfer,5,188100.0,2,Laris
+704,Soto Ayam,14000,1,Minggu,Cash,5,13300.0,2,Tidak Laris
+705,Gado-Gado,12000,5,Rabu,Transfer,10,54000.0,2,Laris
+706,Soto Ayam,14000,10,Kamis,Cash,0,140000.0,2,Laris
+707,Rendang,25000,5,Selasa,Cash,0,125000.0,3,Laris
+708,Ayam Geprek,18000,5,Jumat,Cash,5,85500.0,2,Laris
+709,Mie Goreng,12000,10,Jumat,QRIS,10,108000.0,5,Laris
+710,Soto Ayam,14000,8,Sabtu,QRIS,5,106400.0,4,Laris
+711,Gado-Gado,12000,8,Kamis,Transfer,10,86400.0,3,Laris
+712,Nasi Padang,20000,6,Senin,Transfer,0,120000.0,1,Laris
+713,Soto Ayam,14000,3,Rabu,QRIS,5,39900.0,5,Tidak Laris
+714,Soto Ayam,14000,2,Selasa,QRIS,15,23800.0,5,Tidak Laris
+715,Soto Ayam,14000,4,Rabu,Transfer,15,47600.0,4,Tidak Laris
+716,Soto Ayam,14000,6,Sabtu,QRIS,0,84000.0,5,Laris
+717,Sate Ayam,20000,10,Selasa,QRIS,0,200000.0,5,Laris
+718,Rendang,25000,4,Kamis,QRIS,10,90000.0,1,Tidak Laris
+719,Bakso,13000,8,Jumat,QRIS,5,98800.0,1,Laris
+720,Gado-Gado,12000,8,Kamis,QRIS,15,81600.0,1,Laris
+721,Bakso,13000,3,Minggu,QRIS,0,39000.0,1,Tidak Laris
+722,Mie Goreng,12000,3,Sabtu,QRIS,0,36000.0,3,Tidak Laris
+723,Bakso,13000,6,Rabu,QRIS,10,70200.0,2,Laris
+724,Nasi Goreng,15000,4,Rabu,QRIS,15,51000.0,3,Tidak Laris
+725,Soto Ayam,14000,8,Jumat,Transfer,5,106400.0,3,Laris
+726,Ayam Geprek,18000,8,Senin,QRIS,5,136800.0,2,Laris
+727,Burger,22000,6,Senin,Cash,0,132000.0,2,Laris
+728,Nasi Goreng,15000,3,Senin,QRIS,5,42750.0,3,Tidak Laris
+729,Rendang,25000,5,Kamis,Cash,0,125000.0,2,Laris
+730,Ayam Geprek,18000,7,Jumat,Cash,0,126000.0,3,Laris
+731,Burger,22000,3,Minggu,Cash,0,66000.0,4,Tidak Laris
+732,Nasi Padang,20000,10,Senin,Cash,10,180000.0,5,Laris
+733,Bakso,13000,10,Rabu,Cash,10,117000.0,5,Laris
+734,Bakso,13000,5,Minggu,QRIS,15,55250.0,5,Laris
+735,Bakso,13000,5,Rabu,QRIS,10,58500.0,4,Laris
+736,Bakso,13000,7,Sabtu,Transfer,5,86450.0,3,Laris
+737,Sate Ayam,20000,1,Selasa,Cash,5,19000.0,3,Tidak Laris
+738,Rendang,25000,1,Senin,Transfer,10,22500.0,2,Tidak Laris
+739,Nasi Goreng,15000,1,Senin,Transfer,0,15000.0,1,Tidak Laris
+740,Soto Ayam,14000,6,Selasa,QRIS,5,79800.0,5,Laris
+741,Mie Goreng,12000,9,Sabtu,QRIS,15,91800.0,4,Laris
+742,Ayam Geprek,18000,4,Selasa,Cash,5,68400.0,2,Tidak Laris
+743,Mie Goreng,12000,3,Senin,Transfer,15,30600.0,3,Tidak Laris
+744,Ayam Geprek,18000,10,Kamis,Cash,0,180000.0,4,Laris
+745,Ayam Geprek,18000,2,Selasa,Cash,15,30600.0,1,Tidak Laris
+746,Burger,22000,5,Kamis,Transfer,15,93500.0,2,Laris
+747,Nasi Goreng,15000,4,Kamis,QRIS,5,57000.0,2,Tidak Laris
+748,Gado-Gado,12000,5,Selasa,Cash,10,54000.0,1,Laris
+749,Rendang,25000,3,Jumat,Cash,15,63750.0,5,Tidak Laris
+750,Ayam Geprek,18000,8,Sabtu,Transfer,10,129600.0,4,Laris
+751,Bakso,13000,2,Minggu,QRIS,0,26000.0,4,Tidak Laris
+752,Rendang,25000,6,Minggu,Transfer,10,135000.0,4,Laris
+753,Sate Ayam,20000,2,Kamis,QRIS,15,34000.0,4,Tidak Laris
+754,Gado-Gado,12000,4,Kamis,QRIS,15,40800.0,1,Tidak Laris
+755,Burger,22000,2,Jumat,QRIS,10,39600.0,4,Tidak Laris
+756,Burger,22000,8,Senin,Cash,10,158400.0,2,Laris
+757,Ayam Geprek,18000,1,Rabu,QRIS,10,16200.0,4,Tidak Laris
+758,Gado-Gado,12000,8,Senin,QRIS,15,81600.0,3,Laris
+759,Sate Ayam,20000,4,Minggu,Cash,5,76000.0,1,Tidak Laris
+760,Gado-Gado,12000,10,Sabtu,Transfer,5,114000.0,4,Laris
+761,Sate Ayam,20000,5,Minggu,Cash,5,95000.0,3,Laris
+762,Mie Goreng,12000,7,Selasa,Cash,15,71400.0,3,Laris
+763,Nasi Padang,20000,7,Selasa,Transfer,0,140000.0,3,Laris
+764,Nasi Padang,20000,3,Sabtu,QRIS,15,51000.0,5,Tidak Laris
+765,Soto Ayam,14000,7,Sabtu,Cash,10,88200.0,2,Laris
+766,Burger,22000,5,Jumat,Cash,0,110000.0,1,Laris
+767,Rendang,25000,7,Senin,Transfer,0,175000.0,3,Laris
+768,Mie Goreng,12000,3,Jumat,Cash,5,34200.0,2,Tidak Laris
+769,Bakso,13000,4,Jumat,QRIS,10,46800.0,5,Tidak Laris
+770,Ayam Geprek,18000,7,Minggu,Transfer,15,107100.0,4,Laris
+771,Burger,22000,7,Sabtu,QRIS,15,130900.0,1,Laris
+772,Bakso,13000,3,Jumat,Cash,5,37050.0,2,Tidak Laris
+773,Gado-Gado,12000,9,Kamis,Transfer,10,97200.0,3,Laris
+774,Sate Ayam,20000,9,Selasa,Transfer,5,171000.0,2,Laris
+775,Nasi Padang,20000,4,Minggu,QRIS,15,68000.0,4,Tidak Laris
+776,Sate Ayam,20000,4,Rabu,Transfer,0,80000.0,4,Tidak Laris
+777,Sate Ayam,20000,1,Kamis,Transfer,10,18000.0,5,Tidak Laris
+778,Mie Goreng,12000,5,Selasa,QRIS,15,51000.0,4,Laris
+779,Nasi Padang,20000,4,Sabtu,Cash,0,80000.0,4,Tidak Laris
+780,Bakso,13000,10,Minggu,QRIS,15,110500.0,3,Laris
+781,Soto Ayam,14000,3,Jumat,QRIS,10,37800.0,5,Tidak Laris
+782,Bakso,13000,6,Sabtu,QRIS,10,70200.0,4,Laris
+783,Bakso,13000,2,Sabtu,QRIS,15,22100.0,3,Tidak Laris
+784,Bakso,13000,10,Jumat,Transfer,15,110500.0,5,Laris
+785,Ayam Geprek,18000,10,Kamis,QRIS,10,162000.0,4,Laris
+786,Gado-Gado,12000,9,Selasa,Transfer,15,91800.0,4,Laris
+787,Ayam Geprek,18000,7,Selasa,Transfer,0,126000.0,1,Laris
+788,Nasi Goreng,15000,9,Rabu,QRIS,5,128250.0,5,Laris
+789,Burger,22000,3,Rabu,Transfer,15,56100.0,5,Tidak Laris
+790,Soto Ayam,14000,6,Sabtu,Transfer,15,71400.0,3,Laris
+791,Gado-Gado,12000,3,Sabtu,Cash,5,34200.0,2,Tidak Laris
+792,Sate Ayam,20000,9,Kamis,QRIS,0,180000.0,5,Laris
+793,Nasi Padang,20000,1,Selasa,QRIS,0,20000.0,4,Tidak Laris
+794,Nasi Goreng,15000,6,Senin,Transfer,0,90000.0,2,Laris
+795,Ayam Geprek,18000,10,Senin,Transfer,15,153000.0,1,Laris
+796,Nasi Padang,20000,2,Senin,Cash,5,38000.0,3,Tidak Laris
+797,Nasi Padang,20000,9,Minggu,Transfer,0,180000.0,2,Laris
+798,Nasi Goreng,15000,9,Rabu,QRIS,10,121500.0,4,Laris
+799,Ayam Geprek,18000,1,Minggu,Cash,0,18000.0,4,Tidak Laris
+800,Nasi Padang,20000,7,Senin,Cash,5,133000.0,1,Laris
+801,Rendang,25000,8,Jumat,Cash,0,200000.0,2,Laris
+802,Burger,22000,5,Selasa,Transfer,15,93500.0,5,Laris
+803,Sate Ayam,20000,4,Sabtu,Transfer,15,68000.0,1,Tidak Laris
+804,Soto Ayam,14000,7,Minggu,QRIS,15,83300.0,5,Laris
+805,Sate Ayam,20000,3,Kamis,QRIS,5,57000.0,4,Tidak Laris
+806,Burger,22000,6,Minggu,QRIS,15,112200.0,3,Laris
+807,Sate Ayam,20000,10,Jumat,QRIS,0,200000.0,3,Laris
+808,Burger,22000,2,Jumat,Transfer,10,39600.0,3,Tidak Laris
+809,Nasi Padang,20000,9,Rabu,Cash,5,171000.0,5,Laris
+810,Nasi Goreng,15000,2,Minggu,Cash,10,27000.0,5,Tidak Laris
+811,Bakso,13000,9,Minggu,Transfer,15,99450.0,4,Laris
+812,Gado-Gado,12000,9,Kamis,QRIS,15,91800.0,3,Laris
+813,Mie Goreng,12000,7,Senin,Cash,0,84000.0,2,Laris
+814,Ayam Geprek,18000,2,Kamis,Cash,0,36000.0,2,Tidak Laris
+815,Gado-Gado,12000,9,Jumat,QRIS,5,102600.0,5,Laris
+816,Mie Goreng,12000,9,Jumat,Transfer,10,97200.0,1,Laris
+817,Nasi Goreng,15000,10,Senin,Cash,5,142500.0,2,Laris
+818,Sate Ayam,20000,10,Senin,Transfer,10,180000.0,2,Laris
+819,Nasi Goreng,15000,6,Selasa,QRIS,0,90000.0,3,Laris
+820,Nasi Padang,20000,1,Selasa,Transfer,10,18000.0,5,Tidak Laris
+821,Nasi Goreng,15000,9,Sabtu,Cash,5,128250.0,5,Laris
+822,Gado-Gado,12000,8,Jumat,QRIS,0,96000.0,1,Laris
+823,Burger,22000,8,Sabtu,Transfer,10,158400.0,4,Laris
+824,Burger,22000,6,Kamis,Cash,0,132000.0,2,Laris
+825,Bakso,13000,1,Minggu,QRIS,15,11050.0,1,Tidak Laris
+826,Ayam Geprek,18000,7,Jumat,Cash,10,113400.0,4,Laris
+827,Nasi Goreng,15000,4,Senin,Transfer,10,54000.0,5,Tidak Laris
+828,Burger,22000,5,Kamis,Transfer,10,99000.0,2,Laris
+829,Mie Goreng,12000,4,Sabtu,Cash,15,40800.0,5,Tidak Laris
+830,Burger,22000,6,Rabu,Transfer,10,118800.0,1,Laris
+831,Ayam Geprek,18000,9,Jumat,QRIS,15,137700.0,3,Laris
+832,Sate Ayam,20000,4,Kamis,Transfer,5,76000.0,3,Tidak Laris
+833,Nasi Padang,20000,3,Rabu,QRIS,15,51000.0,4,Tidak Laris
+834,Nasi Padang,20000,5,Rabu,Cash,15,85000.0,5,Laris
+835,Burger,22000,4,Senin,Cash,15,74800.0,4,Tidak Laris
+836,Burger,22000,4,Selasa,QRIS,10,79200.0,5,Tidak Laris
+837,Rendang,25000,2,Senin,Transfer,15,42500.0,5,Tidak Laris
+838,Bakso,13000,7,Kamis,Transfer,10,81900.0,4,Laris
+839,Sate Ayam,20000,8,Minggu,QRIS,5,152000.0,4,Laris
+840,Mie Goreng,12000,1,Selasa,QRIS,10,10800.0,5,Tidak Laris
+841,Nasi Goreng,15000,8,Jumat,Transfer,0,120000.0,3,Laris
+842,Gado-Gado,12000,6,Rabu,QRIS,10,64800.0,5,Laris
+843,Bakso,13000,2,Sabtu,Cash,15,22100.0,3,Tidak Laris
+844,Nasi Padang,20000,3,Rabu,Transfer,0,60000.0,5,Tidak Laris
+845,Mie Goreng,12000,2,Sabtu,QRIS,5,22800.0,2,Tidak Laris
+846,Soto Ayam,14000,2,Selasa,QRIS,10,25200.0,3,Tidak Laris
+847,Sate Ayam,20000,1,Jumat,Cash,0,20000.0,2,Tidak Laris
+848,Burger,22000,6,Jumat,Transfer,0,132000.0,4,Laris
+849,Gado-Gado,12000,10,Selasa,QRIS,15,102000.0,2,Laris
+850,Rendang,25000,4,Rabu,Transfer,10,90000.0,5,Tidak Laris
+851,Ayam Geprek,18000,7,Jumat,QRIS,0,126000.0,4,Laris
+852,Ayam Geprek,18000,10,Sabtu,Cash,10,162000.0,1,Laris
+853,Ayam Geprek,18000,10,Sabtu,Transfer,0,180000.0,4,Laris
+854,Mie Goreng,12000,10,Selasa,Transfer,15,102000.0,1,Laris
+855,Gado-Gado,12000,8,Jumat,Cash,15,81600.0,4,Laris
+856,Bakso,13000,3,Kamis,QRIS,10,35100.0,1,Tidak Laris
+857,Nasi Goreng,15000,1,Kamis,QRIS,10,13500.0,1,Tidak Laris
+858,Nasi Padang,20000,5,Rabu,QRIS,15,85000.0,2,Laris
+859,Ayam Geprek,18000,10,Kamis,Transfer,15,153000.0,5,Laris
+860,Sate Ayam,20000,5,Kamis,QRIS,0,100000.0,3,Laris
+861,Ayam Geprek,18000,4,Rabu,Cash,5,68400.0,5,Tidak Laris
+862,Soto Ayam,14000,5,Minggu,Transfer,15,59500.0,4,Laris
+863,Burger,22000,1,Rabu,QRIS,10,19800.0,3,Tidak Laris
+864,Soto Ayam,14000,1,Selasa,QRIS,10,12600.0,1,Tidak Laris
+865,Bakso,13000,3,Jumat,Transfer,15,33150.0,4,Tidak Laris
+866,Soto Ayam,14000,4,Senin,Transfer,0,56000.0,1,Tidak Laris
+867,Ayam Geprek,18000,2,Jumat,Cash,5,34200.0,1,Tidak Laris
+868,Mie Goreng,12000,2,Senin,Transfer,5,22800.0,5,Tidak Laris
+869,Sate Ayam,20000,3,Rabu,Transfer,0,60000.0,2,Tidak Laris
+870,Nasi Goreng,15000,1,Minggu,Transfer,0,15000.0,4,Tidak Laris
+871,Nasi Padang,20000,8,Minggu,Transfer,0,160000.0,3,Laris
+872,Sate Ayam,20000,5,Selasa,Transfer,10,90000.0,4,Laris
+873,Sate Ayam,20000,4,Selasa,Cash,5,76000.0,1,Tidak Laris
+874,Nasi Goreng,15000,3,Rabu,Cash,15,38250.0,4,Tidak Laris
+875,Nasi Goreng,15000,2,Sabtu,QRIS,5,28500.0,4,Tidak Laris
+876,Rendang,25000,4,Selasa,QRIS,5,95000.0,2,Tidak Laris
+877,Ayam Geprek,18000,10,Sabtu,QRIS,15,153000.0,1,Laris
+878,Nasi Padang,20000,10,Rabu,Transfer,0,200000.0,2,Laris
+879,Ayam Geprek,18000,5,Jumat,Cash,5,85500.0,2,Laris
+880,Burger,22000,5,Senin,Transfer,10,99000.0,5,Laris
+881,Ayam Geprek,18000,6,Sabtu,QRIS,15,91800.0,1,Laris
+882,Bakso,13000,2,Jumat,QRIS,5,24700.0,4,Tidak Laris
+883,Nasi Padang,20000,9,Minggu,QRIS,15,153000.0,1,Laris
+884,Burger,22000,1,Sabtu,QRIS,0,22000.0,4,Tidak Laris
+885,Sate Ayam,20000,2,Jumat,Transfer,15,34000.0,2,Tidak Laris
+886,Soto Ayam,14000,3,Sabtu,Cash,15,35700.0,5,Tidak Laris
+887,Gado-Gado,12000,8,Senin,Cash,10,86400.0,1,Laris
+888,Ayam Geprek,18000,7,Minggu,Cash,15,107100.0,5,Laris
+889,Soto Ayam,14000,9,Kamis,Transfer,0,126000.0,2,Laris
+890,Nasi Goreng,15000,6,Rabu,Cash,15,76500.0,3,Laris
+891,Mie Goreng,12000,2,Rabu,Transfer,10,21600.0,4,Tidak Laris
+892,Gado-Gado,12000,7,Minggu,Transfer,0,84000.0,1,Laris
+893,Gado-Gado,12000,9,Rabu,Cash,15,91800.0,1,Laris
+894,Nasi Goreng,15000,7,Senin,Transfer,5,99750.0,4,Laris
+895,Bakso,13000,7,Senin,Transfer,0,91000.0,1,Laris
+896,Mie Goreng,12000,4,Selasa,Cash,5,45600.0,1,Tidak Laris
+897,Soto Ayam,14000,1,Senin,Cash,15,11900.0,3,Tidak Laris
+898,Mie Goreng,12000,5,Senin,Transfer,10,54000.0,5,Laris
+899,Soto Ayam,14000,3,Minggu,Cash,5,39900.0,4,Tidak Laris
+900,Gado-Gado,12000,4,Sabtu,QRIS,10,43200.0,4,Tidak Laris
+901,Nasi Padang,20000,5,Jumat,Transfer,5,95000.0,5,Laris
+902,Sate Ayam,20000,8,Senin,QRIS,0,160000.0,5,Laris
+903,Mie Goreng,12000,7,Selasa,QRIS,15,71400.0,5,Laris
+904,Ayam Geprek,18000,10,Jumat,Cash,0,180000.0,1,Laris
+905,Mie Goreng,12000,3,Kamis,QRIS,10,32400.0,3,Tidak Laris
+906,Gado-Gado,12000,4,Sabtu,Transfer,10,43200.0,5,Tidak Laris
+907,Gado-Gado,12000,3,Minggu,QRIS,15,30600.0,1,Tidak Laris
+908,Sate Ayam,20000,9,Kamis,Transfer,10,162000.0,4,Laris
+909,Mie Goreng,12000,7,Senin,Transfer,5,79800.0,2,Laris
+910,Mie Goreng,12000,8,Jumat,QRIS,10,86400.0,3,Laris
+911,Sate Ayam,20000,1,Kamis,Cash,10,18000.0,3,Tidak Laris
+912,Soto Ayam,14000,2,Sabtu,Transfer,5,26600.0,3,Tidak Laris
+913,Ayam Geprek,18000,7,Rabu,Transfer,10,113400.0,1,Laris
+914,Burger,22000,6,Kamis,Transfer,0,132000.0,3,Laris
+915,Soto Ayam,14000,9,Selasa,QRIS,0,126000.0,2,Laris
+916,Mie Goreng,12000,6,Minggu,QRIS,15,61200.0,5,Laris
+917,Burger,22000,7,Sabtu,QRIS,15,130900.0,2,Laris
+918,Gado-Gado,12000,10,Sabtu,Transfer,15,102000.0,1,Laris
+919,Burger,22000,7,Senin,Transfer,10,138600.0,2,Laris
+920,Sate Ayam,20000,8,Sabtu,Cash,15,136000.0,5,Laris
+921,Rendang,25000,4,Minggu,QRIS,15,85000.0,1,Tidak Laris
+922,Soto Ayam,14000,7,Selasa,Transfer,10,88200.0,4,Laris
+923,Burger,22000,4,Minggu,QRIS,0,88000.0,1,Tidak Laris
+924,Bakso,13000,5,Minggu,Transfer,10,58500.0,5,Laris
+925,Rendang,25000,4,Rabu,Transfer,10,90000.0,2,Tidak Laris
+926,Gado-Gado,12000,2,Senin,QRIS,15,20400.0,4,Tidak Laris
+927,Rendang,25000,2,Selasa,Cash,0,50000.0,4,Tidak Laris
+928,Bakso,13000,6,Jumat,QRIS,5,74100.0,2,Laris
+929,Soto Ayam,14000,9,Sabtu,QRIS,5,119700.0,2,Laris
+930,Bakso,13000,6,Rabu,QRIS,5,74100.0,5,Laris
+931,Nasi Goreng,15000,1,Minggu,Transfer,0,15000.0,3,Tidak Laris
+932,Mie Goreng,12000,5,Minggu,Cash,5,57000.0,1,Laris
+933,Nasi Padang,20000,6,Sabtu,Cash,15,102000.0,3,Laris
+934,Sate Ayam,20000,9,Sabtu,QRIS,10,162000.0,1,Laris
+935,Rendang,25000,10,Jumat,Cash,0,250000.0,1,Laris
+936,Ayam Geprek,18000,2,Selasa,Transfer,0,36000.0,4,Tidak Laris
+937,Gado-Gado,12000,8,Rabu,Cash,15,81600.0,2,Laris
+938,Sate Ayam,20000,5,Rabu,QRIS,15,85000.0,5,Laris
+939,Soto Ayam,14000,6,Senin,Cash,5,79800.0,1,Laris
+940,Nasi Padang,20000,4,Minggu,Transfer,15,68000.0,2,Tidak Laris
+941,Soto Ayam,14000,2,Senin,Cash,5,26600.0,3,Tidak Laris
+942,Sate Ayam,20000,5,Kamis,Transfer,0,100000.0,3,Laris
+943,Nasi Padang,20000,1,Selasa,Cash,0,20000.0,1,Tidak Laris
+944,Nasi Goreng,15000,6,Kamis,Cash,0,90000.0,3,Laris
+945,Burger,22000,10,Sabtu,Transfer,15,187000.0,3,Laris
+946,Ayam Geprek,18000,4,Jumat,QRIS,0,72000.0,3,Tidak Laris
+947,Nasi Goreng,15000,10,Sabtu,QRIS,10,135000.0,3,Laris
+948,Rendang,25000,8,Sabtu,QRIS,0,200000.0,1,Laris
+949,Burger,22000,7,Sabtu,Transfer,15,130900.0,2,Laris
+950,Burger,22000,3,Sabtu,Cash,15,56100.0,1,Tidak Laris
+951,Sate Ayam,20000,1,Jumat,Transfer,0,20000.0,5,Tidak Laris
+952,Sate Ayam,20000,3,Rabu,Cash,10,54000.0,2,Tidak Laris
+953,Mie Goreng,12000,7,Jumat,Cash,0,84000.0,4,Laris
+954,Soto Ayam,14000,5,Jumat,QRIS,15,59500.0,3,Laris
+955,Bakso,13000,3,Selasa,Transfer,5,37050.0,2,Tidak Laris
+956,Bakso,13000,3,Senin,QRIS,5,37050.0,5,Tidak Laris
+957,Mie Goreng,12000,7,Minggu,Cash,5,79800.0,5,Laris
+958,Nasi Padang,20000,7,Rabu,QRIS,15,119000.0,3,Laris
+959,Mie Goreng,12000,3,Kamis,Cash,0,36000.0,1,Tidak Laris
+960,Ayam Geprek,18000,2,Rabu,QRIS,15,30600.0,2,Tidak Laris
+961,Gado-Gado,12000,8,Rabu,QRIS,15,81600.0,1,Laris
+962,Mie Goreng,12000,5,Selasa,QRIS,0,60000.0,5,Laris
+963,Bakso,13000,5,Sabtu,QRIS,10,58500.0,5,Laris
+964,Mie Goreng,12000,5,Jumat,Transfer,15,51000.0,3,Laris
+965,Sate Ayam,20000,10,Selasa,Transfer,10,180000.0,2,Laris
+966,Rendang,25000,7,Rabu,QRIS,10,157500.0,5,Laris
+967,Nasi Goreng,15000,9,Selasa,QRIS,10,121500.0,2,Laris
+968,Bakso,13000,3,Minggu,QRIS,0,39000.0,2,Tidak Laris
+969,Mie Goreng,12000,9,Selasa,Cash,5,102600.0,3,Laris
+970,Gado-Gado,12000,7,Kamis,Transfer,15,71400.0,5,Laris
+971,Rendang,25000,4,Minggu,Transfer,10,90000.0,4,Tidak Laris
+972,Mie Goreng,12000,3,Senin,Transfer,5,34200.0,2,Tidak Laris
+973,Rendang,25000,2,Jumat,QRIS,5,47500.0,4,Tidak Laris
+974,Burger,22000,2,Senin,Cash,15,37400.0,2,Tidak Laris
+975,Bakso,13000,3,Kamis,Transfer,15,33150.0,3,Tidak Laris
+976,Gado-Gado,12000,7,Rabu,Transfer,0,84000.0,4,Laris
+977,Nasi Padang,20000,3,Jumat,Cash,0,60000.0,5,Tidak Laris
+978,Burger,22000,5,Kamis,Transfer,5,104500.0,2,Laris
+979,Soto Ayam,14000,6,Rabu,Transfer,10,75600.0,2,Laris
+980,Ayam Geprek,18000,8,Senin,Cash,0,144000.0,2,Laris
+981,Soto Ayam,14000,9,Rabu,Transfer,15,107100.0,2,Laris
+982,Gado-Gado,12000,7,Minggu,Transfer,0,84000.0,5,Laris
+983,Bakso,13000,10,Sabtu,QRIS,10,117000.0,4,Laris
+984,Bakso,13000,1,Sabtu,Transfer,10,11700.0,3,Tidak Laris
+985,Nasi Goreng,15000,10,Jumat,Cash,10,135000.0,2,Laris
+986,Gado-Gado,12000,3,Jumat,QRIS,15,30600.0,5,Tidak Laris
+987,Rendang,25000,10,Jumat,QRIS,15,212500.0,3,Laris
+988,Soto Ayam,14000,9,Kamis,QRIS,15,107100.0,1,Laris
+989,Ayam Geprek,18000,5,Selasa,Cash,10,81000.0,1,Laris
+990,Ayam Geprek,18000,2,Rabu,QRIS,15,30600.0,3,Tidak Laris
+991,Rendang,25000,3,Jumat,Cash,5,71250.0,1,Tidak Laris
+992,Soto Ayam,14000,2,Sabtu,Cash,10,25200.0,3,Tidak Laris
+993,Nasi Goreng,15000,9,Rabu,Transfer,0,135000.0,3,Laris
+994,Nasi Goreng,15000,8,Jumat,Cash,0,120000.0,5,Laris
+995,Nasi Padang,20000,9,Rabu,Transfer,10,162000.0,1,Laris
+996,Ayam Geprek,18000,5,Selasa,Cash,0,90000.0,3,Laris
+997,Ayam Geprek,18000,8,Selasa,Transfer,0,144000.0,3,Laris
+998,Nasi Padang,20000,1,Kamis,Transfer,15,17000.0,3,Tidak Laris
+999,Mie Goreng,12000,1,Minggu,QRIS,5,11400.0,3,Tidak Laris
+1000,Nasi Padang,20000,1,Senin,QRIS,10,18000.0,2,Tidak Laris
